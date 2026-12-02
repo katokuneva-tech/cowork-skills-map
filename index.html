@@ -74,6 +74,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 <main id="file-viewer" class="file-viewer" hidden><div class="file-toolbar"><div><p id="file-label" class="eyebrow">Файл</p><h1 id="file-title"></h1><p id="file-path"></p></div><button id="download-file" class="primary" type="button">Скачать файл ↓</button></div><p id="file-description" class="file-description"></p><pre id="file-text" tabindex="0"></pre><div id="file-visual" class="file-visual" hidden></div><button id="viewer-back" class="text-button" type="button">← Вернуться к материалам</button></main>
 </section>
 <noscript><div class="noscript">Для расшифровки материалов нужен JavaScript. Включите его и обновите страницу.</div></noscript>
+<script id="vault-manifest" type="application/json">{"version":1,"bytes":12066606,"sha256":"06a2251c4a3c10623b26c4b729317a871f0caf9f464ea8e10eae1cbc2a2c2938","parts":[{"path":"vault-parts/06a2251c4a3c1062-000.bin","bytes":524288,"sha256":"2c06dc0f1f3999f447e7449b05876fed57be8bde1a363a2956e7c96d728a60ea"},{"path":"vault-parts/06a2251c4a3c1062-001.bin","bytes":524288,"sha256":"f3c4ee683ef69dff9932bc005d39dab40b34aa8891269ed91d291b4d7ffdd728"},{"path":"vault-parts/06a2251c4a3c1062-002.bin","bytes":524288,"sha256":"a960a8277cf507f7fdce88c1bae3cf1786943a929134c98c74b608f9b454a98b"},{"path":"vault-parts/06a2251c4a3c1062-003.bin","bytes":524288,"sha256":"64acc3927bc7824bb6e60373fb28d4e673daafa2c3cd92008a88bf93b5d5119d"},{"path":"vault-parts/06a2251c4a3c1062-004.bin","bytes":524288,"sha256":"64f0db0e235129dc8c21bdda50a2dbf256a7c33860d2d47dd10de884c19e67b4"},{"path":"vault-parts/06a2251c4a3c1062-005.bin","bytes":524288,"sha256":"330e582cc645eb7296b6c6c442f37fabbe5be9770155b18fdf3a03cea62177a9"},{"path":"vault-parts/06a2251c4a3c1062-006.bin","bytes":524288,"sha256":"3a21e6e4ef9c64d0ade811576d7ac1c16548228e58651dfc0e1f2593eda4ede6"},{"path":"vault-parts/06a2251c4a3c1062-007.bin","bytes":524288,"sha256":"b45592afbb23e5d661b45555cc29a6104a0fd585de21294a23c952bc9df3dd6f"},{"path":"vault-parts/06a2251c4a3c1062-008.bin","bytes":524288,"sha256":"7afb61c096d91f64dc15fc47a4585e0fcef8de48376f8f3a151306aa411f88a1"},{"path":"vault-parts/06a2251c4a3c1062-009.bin","bytes":524288,"sha256":"179d044d36051adecb4b982242d93f625142b9899bf1c93a8540534d15e42a27"},{"path":"vault-parts/06a2251c4a3c1062-010.bin","bytes":524288,"sha256":"b096712b88769ceeb064cc8463e03e5bd1ee128d9f050dc92ad8051b528afaec"},{"path":"vault-parts/06a2251c4a3c1062-011.bin","bytes":524288,"sha256":"a81c62192f93f3a2e118cf46689f563ca9533f1e3eec4625c8a41365525b83b6"},{"path":"vault-parts/06a2251c4a3c1062-012.bin","bytes":524288,"sha256":"aaef1794ae07a19cad6584d2a4c2750617fb5969b3ee21078cfa87f584a4ca2c"},{"path":"vault-parts/06a2251c4a3c1062-013.bin","bytes":524288,"sha256":"7e6344f4d234fa724a205ff2840b744262fb0c542f2a665e2fd7b9f46c8978cd"},{"path":"vault-parts/06a2251c4a3c1062-014.bin","bytes":524288,"sha256":"2a0f4436d426756906c95bd00f9ce6f5453dda5021556013e886770f750fe6c0"},{"path":"vault-parts/06a2251c4a3c1062-015.bin","bytes":524288,"sha256":"31e8684e76ad4894a6a0eb64e1cf271791b849816973d12c6870471926891820"},{"path":"vault-parts/06a2251c4a3c1062-016.bin","bytes":524288,"sha256":"03e342d6d060fcfe2e4762e311d5f99ac7293750502a565076a72ead6e8ea710"},{"path":"vault-parts/06a2251c4a3c1062-017.bin","bytes":524288,"sha256":"fa85688a727f7e9bf8265c7b65b97035ae0877f97286b2d5462f2cc2a66ce5ac"},{"path":"vault-parts/06a2251c4a3c1062-018.bin","bytes":524288,"sha256":"88170a7033f7350d0f95c41622f72d059cc204a028d608ef561ec6b09e0f4a27"},{"path":"vault-parts/06a2251c4a3c1062-019.bin","bytes":524288,"sha256":"f7d621479aef30939cb5a4b8035b776dee9d6719c355a4e284abf7b5ceb38085"},{"path":"vault-parts/06a2251c4a3c1062-020.bin","bytes":524288,"sha256":"6ba99b99a923bcb58e3e93d2b0c56887850258d799dede1823862c32d7130e0c"},{"path":"vault-parts/06a2251c4a3c1062-021.bin","bytes":524288,"sha256":"b4977e1991497347321b12da64e5d7b881d67e004f6e86b0b4125541278456be"},{"path":"vault-parts/06a2251c4a3c1062-022.bin","bytes":524288,"sha256":"b0c709e0b83f375af18a0a2d59dc33f850bcfe92404921e59c77f56ba509957d"},{"path":"vault-parts/06a2251c4a3c1062-023.bin","bytes":7982,"sha256":"ccef8718101a9152ac4381373fe47cf9a67ce49147757be59c5d3e5a384aa75b"}]}</script>
 <script>(() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -361,19 +362,97 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
     $('page-kind').textContent='Материалы';$('page-title').textContent=basename(path);document.title='Карта профессий · '+basename(path);
   }
 
+  function vaultManifest() {
+    const node=$('vault-manifest');let manifest;
+    try{manifest=node&&JSON.parse(node.textContent);}catch(_){/* Reject stale or malformed publication metadata. */}
+    const fail=()=>{throw new PortalError('format','Список частей архива отсутствует или устарел. Перезагрузите страницу и попробуйте снова. Пароль ещё не проверялся.');};
+    if(!manifest||manifest.version!==1||!Number.isSafeInteger(manifest.bytes)||manifest.bytes<52||manifest.bytes>268435456||!/^[a-f0-9]{64}$/.test(manifest.sha256||'')||!Array.isArray(manifest.parts)||!manifest.parts.length||manifest.parts.length>512)fail();
+    const seen=new Set();let total=0;
+    for(const part of manifest.parts){
+      if(!part||typeof part.path!=='string'||!/^vault-parts\/[a-f0-9]{8,64}-[0-9]{3,}\.bin$/.test(part.path)||seen.has(part.path)||!Number.isSafeInteger(part.bytes)||part.bytes<1||part.bytes>524288||!/^[a-f0-9]{64}$/.test(part.sha256||''))fail();
+      seen.add(part.path);total+=part.bytes;
+    }
+    if(total!==manifest.bytes)fail();
+    return manifest;
+  }
+  async function loadEncryptedArchive(attempt, signal) {
+    const manifest=vaultManifest(),pool=new AbortController(),received=manifest.parts.map(()=>0),parts=new Array(manifest.parts.length);
+    const abortError=()=>new DOMException('Загрузка отменена','AbortError');
+    const ensureActive=()=>{if(signal.aborted||pool.signal.aborted||attempt!==session)throw abortError();};
+    const onAbort=()=>pool.abort();signal.addEventListener('abort',onAbort,{once:true});
+    const progress=()=>{if(!signal.aborted&&attempt===session)message('Загружаем материалы: '+Math.min(99,Math.floor(received.reduce((sum,n)=>sum+n,0)*100/manifest.bytes))+'%','busy');};
+    const sha256=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+    function wait(ms){return new Promise((resolve,reject)=>{
+      let timer;const cancelled=()=>{clearTimeout(timer);pool.signal.removeEventListener('abort',cancelled);reject(abortError());};
+      if(pool.signal.aborted||signal.aborted){reject(abortError());return;}
+      timer=setTimeout(()=>{pool.signal.removeEventListener('abort',cancelled);resolve();},ms);pool.signal.addEventListener('abort',cancelled,{once:true});
+    });}
+    async function loadPart(index){
+      const part=manifest.parts[index];
+      for(let retry=0;retry<3;retry++){
+        ensureActive();received[index]=0;progress();
+        const request=new AbortController();let timedOut=false,reader=null,buffer=null;
+        const cancel=()=>request.abort();pool.signal.addEventListener('abort',cancel,{once:true});
+        const timer=setTimeout(()=>{timedOut=true;request.abort();},30000);
+        try{
+          const response=await fetch(new URL(part.path,location.href.split('#')[0]),{cache:'no-store',credentials:'omit',redirect:'error',signal:request.signal});
+          if(!response.ok)throw new PortalError('network','Не удалось загрузить часть архива (HTTP '+response.status+'). Повторите попытку. Пароль ещё не проверялся.');
+          buffer=new Uint8Array(part.bytes);let offset=0;
+          if(response.body?.getReader){
+            reader=response.body.getReader();
+            while(true){
+              const chunk=await reader.read();ensureActive();if(chunk.done)break;
+              if(offset+chunk.value.length>part.bytes)throw new PortalError('format','Размер части архива не совпадает. Перезагрузите страницу. Пароль ещё не проверялся.');
+              buffer.set(chunk.value,offset);offset+=chunk.value.length;received[index]=offset;progress();
+            }
+          }else{
+            const bytes=new Uint8Array(await response.arrayBuffer());ensureActive();
+            if(bytes.length!==part.bytes)throw new PortalError('format','Размер части архива не совпадает. Перезагрузите страницу. Пароль ещё не проверялся.');
+            buffer.set(bytes);offset=bytes.length;received[index]=offset;progress();
+          }
+          if(offset!==part.bytes||await sha256(buffer)!==part.sha256)throw new PortalError('format','Часть архива повреждена или устарела. Перезагрузите страницу. Пароль ещё не проверялся.');
+          ensureActive();return buffer;
+        }catch(error){
+          buffer?.fill(0);received[index]=0;ensureActive();
+          if(retry===2){
+            if(error instanceof PortalError)throw error;
+            throw new PortalError('network',timedOut?'Загрузка части архива заняла слишком много времени. Повторите попытку. Пароль ещё не проверялся.':'Не удалось загрузить все части архива. Проверьте подключение и повторите попытку. Пароль ещё не проверялся.');
+          }
+        }finally{
+          clearTimeout(timer);pool.signal.removeEventListener('abort',cancel);request.abort();
+          try{reader?.releaseLock();}catch(_){/* The aborted stream may already be released. */}
+        }
+        await wait(250*2**retry);
+      }
+    }
+    let next=0,archive=null;const workers=[];
+    try{
+      ensureActive();progress();
+      for(let worker=0;worker<Math.min(3,manifest.parts.length);worker++)workers.push((async()=>{
+        while(next<manifest.parts.length){const index=next++;parts[index]=await loadPart(index);}
+      })());
+      try{await Promise.all(workers);}catch(error){pool.abort();await Promise.allSettled(workers);throw error;}
+      ensureActive();archive=new Uint8Array(manifest.bytes);let offset=0;
+      for(const part of parts){archive.set(part,offset);offset+=part.length;part.fill(0);}
+      if(await sha256(archive)!==manifest.sha256)throw new PortalError('format','Проверка целостности архива не пройдена. Перезагрузите страницу. Пароль ещё не проверялся.');
+      ensureActive();message('Загружаем материалы: 100%','busy');return archive;
+    }catch(error){archive?.fill(0);for(const part of parts)part?.fill(0);throw error;}
+    finally{signal.removeEventListener('abort',onAbort);pool.abort();}
+  }
+
   async function unlock(password, attempt) {
     if(!window.isSecureContext||!crypto?.subtle)throw new PortalError('unsupported','Для открытия нужен браузер с Web Crypto и защищённое соединение HTTPS.');
     if(typeof DecompressionStream!=='function')throw new PortalError('unsupported','Этот браузер не поддерживает распаковку архива. Откройте страницу в актуальном Chrome, Edge, Firefox или Safari.');
-    message('Загружаем защищённый архив…','busy');
     if(!encrypted){
-      controller=new AbortController();let response;
-      try{response=await fetch(new URL('vault.bin',location.href.split('#')[0]),{cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal});}
-      catch(error){if(error.name==='AbortError')throw error;throw new PortalError('network','Не удалось загрузить архив. Проверьте подключение и повторите попытку. Пароль ещё не проверялся.');}
-      if(!response.ok)throw new PortalError('network','Сервер не отдал архив (HTTP '+response.status+'). Попробуйте позже. Пароль ещё не проверялся.');
-      try{encrypted=new Uint8Array(await response.arrayBuffer());}catch(_){throw new PortalError('network','Загрузка архива прервалась. Повторите попытку.');}
+      const loading=new AbortController();controller=loading;
+      try{
+        const loaded=await loadEncryptedArchive(attempt,loading.signal);
+        if(attempt!==session){loaded.fill(0);return;}
+        encrypted=loaded;
+      }finally{if(controller===loading)controller=null;}
     }
     if(attempt!==session)return;
-    if(encrypted.length<52||decoder.decode(encrypted.subarray(0,8))!=='CWVAULT1')throw new PortalError('format','Защищённый архив имеет неверный формат. Нужна новая копия файла vault.bin.');
+    if(encrypted.length<52||decoder.decode(encrypted.subarray(0,8))!=='CWVAULT1')throw new PortalError('format','Защищённый архив имеет неверный формат. Обновите страницу и попробуйте снова.');
     message('Проверяем пароль и расшифровываем…','busy');
     const passwordBytes=encoder.encode(password);password='';let key,packed;
     try{
